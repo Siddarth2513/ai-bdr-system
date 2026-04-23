@@ -1,53 +1,56 @@
-# My Project
+# My Project (Explained Simply)
 
 Hi Grandma,
 
-I built a system that helps companies send smart emails to potential customers automatically.
+My friend and I built a system that helps companies send emails to potential customers automatically.
 
-Instead of a human writing emails one by one, my system:
-1. Takes a list of people (from a CSV file)
-2. Understands their company and industry
-3. Thinks about what that company might need
-4. Writes a personalized email for them
-5. Gives a score on how good that lead is
+Instead of someone typing emails one by one, the system reads a list of people and creates messages for them.
 
-So basically, it acts like a **digital sales assistant**.
+It also tries to understand what each company might need and writes a message that feels personal.
 
 ---
 
-# What makes it “AI”?
+## What I Worked On
 
-The system uses Artificial Intelligence (AI) to:
-- Understand companies
-- Generate insights
-- Write human-like emails
+In this project, I helped by working on a small but important part.
 
-It doesn’t copy text — it creates new content every time.
+I helped handle how the system reads the list of people and processes the data step by step.
 
----
+For example, I worked on code like this:
 
-# How it works (in simple terms)
+```python
+import csv
 
-1. User uploads a file with names and companies
-2. My backend reads the file
-3. AI processes each row
-4. It generates:
-   - Insights
-   - Email
-   - Score
-5. Results are shown on the website
+def read_file(file_path):
+    data = []
+    with open(file_path, 'r') as file:
+        reader = csv.DictReader(file)
+        for row in reader:
+            data.append(row)
+    return data
+```
 
----
+This helps the system take input (names and companies) and prepare it so the rest of the system can use it.
 
-# What I learned
-
-- How to connect frontend and backend
-- How AI APIs work
-- How to handle real-world errors (like limits, crashes)
-- How to optimize performance
+I also helped in organizing how the results are shown after processing.
 
 ---
 
-# In one line
+## In Simple Words
 
-It’s like giving a salesperson an AI brain that works instantly.
+It’s like:
+You give a list of people → the system reads it → understands them → and writes emails automatically.
+
+---
+
+## What I Learned
+
+* How to read and handle data from files
+* How different parts of a project connect together
+* How small pieces of code help build a big system
+
+---
+
+## One Line
+
+I helped build a system that reads data and helps create smart emails automatically.
